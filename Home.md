@@ -1,3 +1,8 @@
+
+<img width="127" alt="continueButtonACT" src="https://user-images.githubusercontent.com/59182173/201594953-e3cabb59-b614-4e36-ba49-d5c5b46e9c1e.PNG">
+<img width="118" alt="continueButtonHOV" src="https://user-images.githubusercontent.com/59182173/201594961-7c981982-66e7-4c8b-bd60-0c632dc6ac84.PNG">
+<img width="102" alt="verifyACT" src="https://user-images.githubusercontent.com/59182173/201594964-d134ce07-58d1-413b-9ab1-0df19b04015e.PNG">
+<img width="98" alt="verifyHOV" src="https://user-images.githubusercontent.com/59182173/201594971-d67b2c07-f1f3-4743-8db0-326e8309d6d1.PNG">
 Welcome to the firstproject wiki!
 ![healthedge-logo](https://user-images.githubusercontent.com/59182173/199460471-6b1537b7-4574-42ae-b61b-4dca04ce6e49.png)
 
