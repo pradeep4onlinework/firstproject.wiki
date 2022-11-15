@@ -14,3 +14,7 @@ Welcome to the firstproject wiki!
 ![lines_darkmode](https://user-images.githubusercontent.com/59182173/199925079-7231be17-de99-4ca9-a278-ec87cbc43da0.svg)
 ![Triangle_DarkMode](https://user-images.githubusercontent.com/59182173/199925080-8a655ee2-cdd8-4e6f-ab4c-071a4af3f056.svg)
 
+
+<img width="44" alt="errIcon" src="https://user-images.githubusercontent.com/59182173/201827842-56873ecb-cdea-4735-9a82-7fc4500f753e.PNG">
+
+
